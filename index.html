@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>원큐 판매점 안내</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='150 100 725 860'%3E%3Cpath fill='%235b65ff' d='M420 708A292 292 0 1 1 740 620L435 912V722L625 540A157 157 0 1 0 545 588Z'/%3E%3C/svg%3E">
+<meta name="claude:search" content="통신·렌탈 판매점을 위한 영업 플랫폼 원큐를 소개하는 홍보용 홈페이지입니다. 정책 확인, 고객 접수, 개통·정산을 한곳에서 처리하는 흐름, 휴무일이나 까다로운 고객 상담을 대신 맡아주는 상담대행, 그리고 인터넷·TV, 가전렌탈, 기업용 인터넷, CCTV, 토스플레이스, 랜선공사 상품을 보여줍니다. 흰 바탕에 큰 굵은 제목과 휴대폰 화면 목업을 쓴 핀테크 앱 소개 페이지 스타일입니다.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#101013);--ink:light-dark(#191f28,#f2f4f6);--sub:light-dark(#4e5968,#b0b8c1);--mute:light-dark(#8b95a1,#7e8794);
+--gray:light-dark(#f2f4f6,#1c1d22);--card:light-dark(#ffffff,#24252b);--line:light-dark(#e5e8eb,#2c2e35);
+--b:#5b65ff;--bd:light-dark(#4450f0,#8a92ff);--bs:light-dark(#eef0ff,#23264a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Pretendard,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+.band{padding-block:clamp(72px,10vw,140px);padding-left:max(5vw,20px);padding-right:max(5vw,20px)}
+.in{max-width:1140px;margin:0 auto}
+h1,h2,h3{margin:0;font-weight:700;letter-spacing:-.025em}
+h1{font-size:clamp(38px,6vw,64px);line-height:1.18}
+h2{font-size:clamp(30px,4.4vw,48px);line-height:1.25}
+h3{font-size:21px;line-height:1.35}
+p{margin:0}
+.sub{font-size:clamp(17px,1.7vw,20px);color:var(--sub);margin-top:20px;line-height:1.6}
+.k{color:var(--b);font-weight:700;font-size:17px;margin-bottom:14px}
+.c{text-align:center}.c .sub{margin-inline:auto;max-width:34em}
+.gray{background:var(--gray)}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(14px)}
+nav{max-width:1140px;margin:0 auto;height:64px;display:flex;align-items:center;gap:8px;padding-inline:max(5vw,20px)}
+.logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:21px;margin-right:auto;letter-spacing:-.02em}
+.menu a{font-size:15px;color:var(--sub);padding:10px 14px;border-radius:10px;font-weight:500}
+.menu a:hover{background:var(--gray);color:var(--ink)}
+@media(max-width:760px){.menu{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:16px;background:var(--b);color:#fff;font-weight:600;font-size:17px;border:0;cursor:pointer;font-family:inherit;transition:filter .15s}
+.btn:hover{filter:brightness(1.07)}
+.btn.s{min-height:40px;padding:0 16px;border-radius:12px;font-size:15px}
+.btn.w{background:var(--bs);color:var(--bd)}
+.btn.d{background:light-dark(#191f28,#f2f4f6);color:light-dark(#fff,#191f28)}
+:focus-visible{outline:3px solid var(--b);outline-offset:3px}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:clamp(40px,6vw,88px);padding-bottom:clamp(56px,7vw,96px)}
+.acts{display:flex;gap:10px;flex-wrap:wrap;margin-top:36px}
+.chips{display:grid;grid-template-columns:repeat(3,max-content);gap:8px;margin-top:28px}
+.chips span{text-align:center;white-space:nowrap}
+.chips span{font-size:14px;font-weight:600;color:var(--sub);background:var(--gray);padding:7px 13px;border-radius:999px}
+@media(max-width:420px){.chips{grid-template-columns:repeat(3,minmax(0,1fr))}.chips span{font-size:13px;padding:7px 4px}}
+@media(max-width:880px){.hero{grid-template-columns:minmax(0,1fr)}}
+
+/* phone mockup */
+.phone{width:min(330px,100%);margin:0 auto;aspect-ratio:9/19.4;border-radius:46px;background:#191f28;padding:11px;box-shadow:0 40px 80px -30px rgba(40,50,140,.45),0 0 0 1px #2c2f38 inset}
+.scr{height:100%;border-radius:36px;background:light-dark(#f4f5fb,#17181d);overflow:hidden;display:flex;flex-direction:column;font-size:13px;position:relative}
+.scr img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.isl{width:96px;height:26px;background:#191f28;border-radius:20px;margin:9px auto 4px;flex:none}
+.top{display:flex;align-items:center;gap:6px;padding:6px 16px 10px;font-weight:800;font-size:16px}
+.scr .hi{margin:0 12px;background:var(--card);border-radius:20px;padding:14px}
+.hi b{font-size:15px;display:block}
+.hi small{color:var(--mute);font-size:12px}
+.cnt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:12px 0}
+.cnt div{background:var(--gray);border-radius:12px;padding:8px 8px 7px}
+.cnt span{font-size:11px;color:var(--sub);display:block}
+.cnt strong{font-size:15px}
+.go{background:var(--b);color:#fff;text-align:center;border-radius:12px;padding:10px;font-weight:700;font-size:14px}
+.cat{margin:14px 12px 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.cat div{background:var(--card);border-radius:14px;padding:10px 4px 8px;text-align:center;font-size:11px;font-weight:600;color:var(--sub)}
+.cat svg{width:28px;height:28px;display:block;margin:0 auto 5px}
+.tab{margin-top:auto;display:flex;justify-content:space-around;background:var(--card);padding:10px 4px 16px;font-size:10px;color:var(--mute)}
+.tab span:first-child{color:var(--b);font-weight:700}
+.mk{font-size:13px;color:var(--mute);text-align:center;margin-top:14px}
+
+/* products */
+.prod{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:56px}
+.prod article{background:var(--card);border-radius:24px;padding:28px 26px 30px}
+.prod .ic{width:60px;height:60px;border-radius:18px;background:var(--bs);display:grid;place-items:center;margin-bottom:22px}
+.prod .ic svg{width:34px;height:34px}
+.prod p{color:var(--sub);font-size:16px;margin-top:8px}
+@media(max-width:860px){.prod{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.prod{grid-template-columns:minmax(0,1fr)}.prod article{display:grid;grid-template-columns:60px minmax(0,1fr);gap:0 18px;padding:22px}.prod .ic{margin:0;grid-row:span 2}}
+
+/* flow */
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:56px;counter-reset:s}
+.flow div{background:var(--gray);border-radius:24px;padding:26px 22px;position:relative}
+.flow div::before{counter-increment:s;content:counter(s);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--b);color:#fff;font-weight:700;font-size:16px;margin-bottom:18px}
+.flow div:not(:last-child)::after{content:"";position:absolute;right:-9px;top:42px;width:6px;height:6px;border-top:2px solid var(--mute);border-right:2px solid var(--mute);transform:rotate(45deg);z-index:1}
+.flow p{color:var(--sub);font-size:15px;margin-top:6px}
+@media(max-width:860px){.flow{grid-template-columns:repeat(2,minmax(0,1fr))}.flow div::after{display:none}}
+@media(max-width:480px){.flow{grid-template-columns:minmax(0,1fr)}}
+
+/* feature rows */
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.feat.r .txt{order:2}
+@media(max-width:860px){.feat{grid-template-columns:minmax(0,1fr)}.feat.r .txt{order:0}}
+.mock{background:var(--gray);border-radius:32px;padding:clamp(20px,4vw,40px);display:grid;gap:10px}
+.white .mock{background:var(--gray)}
+.gray .mock{background:var(--card)}
+.li{background:var(--card);border-radius:18px;padding:16px 18px;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center}
+.gray .li{background:var(--gray)}
+.li i{width:44px;height:44px;border-radius:14px;background:var(--bs);display:grid;place-items:center;font-style:normal;font-weight:800;color:var(--bd);font-size:15px}
+.li b{display:block;font-size:16px}
+.li small{color:var(--mute);font-size:14px}
+.pill{font-size:13px;font-weight:700;padding:5px 10px;border-radius:999px;background:var(--bs);color:var(--bd);white-space:nowrap}
+.pill.g{background:light-dark(#e8f8ef,#163324);color:light-dark(#0b8a4c,#4fd690)}
+.pill.o{background:light-dark(#fff3e6,#3a2a17);color:light-dark(#d26a00,#ffae55)}
+.pill.n{background:var(--gray);color:var(--sub)}
+.gray .pill.n{background:var(--card)}
+.fld{background:var(--card);border-radius:16px;padding:12px 16px}
+.fld span{display:block;font-size:13px;color:var(--mute)}
+.fld b{font-size:17px;font-weight:600}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.mock .go{font-size:16px;padding:15px;border-radius:16px}
+
+/* agent */
+.agent{background:var(--bs)}
+.agent .mock{background:var(--card)}
+.agent .li{background:var(--gray)}
+.call{display:flex;gap:14px;align-items:center;background:var(--b);color:#fff;border-radius:20px;padding:18px}
+.call .av{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--b);display:grid;place-items:center;font-weight:800;font-size:14px;flex:none;box-shadow:0 0 0 6px rgba(255,255,255,.25)}
+.call b{display:block;font-size:17px}
+.call small{font-size:14px;opacity:.85}
+.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(40px,5vw,64px)}
+.cases div{background:var(--card);border-radius:24px;padding:28px 24px}
+.cases b{font-size:20px;display:block;margin-bottom:8px;color:var(--bd)}
+.cases p{color:var(--sub);font-size:16px}
+@media(max-width:760px){.cases{grid-template-columns:minmax(0,1fr)}}
+.tel{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 40px;margin-top:40px}
+.tel a{display:block;text-align:center}
+.tel span{display:block;font-size:15px;opacity:.85}
+.tel strong{font-size:clamp(28px,4vw,40px);font-weight:700;letter-spacing:-.01em}
+
+/* tools */
+.tools{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:56px}
+.tools div{background:var(--gray);border-radius:24px;padding:26px 22px}
+.tools .ic{width:60px;height:60px;border-radius:18px;background:var(--bs);display:grid;place-items:center;margin-bottom:20px}
+.tools .ic svg{width:34px;height:34px}
+.tools b{font-size:19px;display:block;margin-bottom:6px}
+.tools p{color:var(--sub);font-size:15px}
+@media(max-width:860px){.tools{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:440px){.tools{grid-template-columns:minmax(0,1fr)}}
+
+/* devices */
+.dev{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:56px}
+.dev a{background:var(--card);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:10px;transition:transform .15s}
+.dev a:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.dev a{transition:none}.dev a:hover{transform:none}}
+.dev svg{width:52px;height:52px;margin-bottom:10px}
+.dev p{color:var(--sub);font-size:16px}
+.dev em{font-style:normal;color:var(--bd);font-weight:600;margin-top:auto;padding-top:14px}
+@media(max-width:640px){.dev{grid-template-columns:minmax(0,1fr)}}
+
+/* cta */
+.cta{background:var(--b);color:#fff;text-align:center;padding-block:22px}
+.cta h2{font-size:clamp(24px,3vw,32px)}
+.cta .tel strong{font-size:clamp(22px,3vw,30px)}
+.cta .tel span{font-size:13px}
+.cta-logo{width:52px;height:52px;margin:0 auto 10px;border-radius:16px;background:#fff;display:grid;place-items:center;box-shadow:0 18px 40px -16px rgba(20,24,120,.55)}
+.cta .sub{color:rgba(255,255,255,.85)}
+.cta .btn{background:#fff;color:#3640d8}
+.cta .btn.o{background:rgba(255,255,255,.16);color:#fff}
+.cta .acts{justify-content:center;margin-top:16px}
+.cta .tel{margin-top:12px;gap:8px 32px}
+.cta .sub{margin-top:8px;font-size:16px}
+
+footer{padding:40px max(5vw,20px) 56px;color:var(--mute);font-size:14px;background:var(--bg)}
+footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 32px}
+footer a{color:var(--sub)}
+/* phones & foldables */
+@media(max-width:600px){
+  body{font-size:16px}
+  .band{padding-block:52px}
+  .band.cta{padding-block:24px}
+  .hero{padding-top:28px;padding-bottom:44px;gap:32px}
+  .acts{margin-top:28px}
+  .acts .btn{flex:1 1 auto}
+  .phone{width:min(250px,72vw);border-radius:36px;padding:8px}
+  .scr{border-radius:29px}
+  .prod,.flow,.tools,.dev,.cases,.svc{margin-top:32px}
+  .prod{gap:10px}
+  .prod article{padding:18px}
+  .flow{gap:10px}
+  .flow div{display:grid;grid-template-columns:34px minmax(0,1fr);column-gap:14px;padding:18px}
+  .flow div::before{margin:0;grid-row:span 2}
+  .tools{gap:10px}
+  .tools div{display:grid;grid-template-columns:52px minmax(0,1fr);column-gap:16px;padding:18px}
+  .tools .ic{width:52px;height:52px;margin:0;grid-row:span 2;border-radius:16px}
+  .tools .ic svg{width:30px;height:30px}
+  .cases{gap:10px}.cases div{padding:20px}
+  .mock{padding:14px;border-radius:24px}
+  .li{padding:12px;gap:10px;grid-template-columns:38px minmax(0,1fr) auto}
+  .li i{width:38px;height:38px;border-radius:12px;font-size:13px}
+  .li b{font-size:15px}.li small{font-size:13px}
+  .call{padding:14px}
+  .dev a{padding:22px}
+  .cta .acts .btn{flex:1 1 40%;padding:0 12px}
+  .cta .acts .btn:first-child{flex-basis:100%}
+}
+@media(max-width:420px){
+  .two{grid-template-columns:minmax(0,1fr)}
+  .pill{font-size:12px;padding:4px 8px}
+}
+/* unfolded foldables / small tablets: keep two columns where they fit */
+@media(min-width:601px) and (max-width:880px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:28px}
+  .phone{width:min(280px,100%)}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <nav aria-label="주 메뉴">
+    <a class="logo" href="#top">
+      <svg width="24" height="31" viewBox="200 130 625 800" aria-hidden="true"><path fill="#5b65ff" d="M420 708A292 292 0 1 1 740 620L435 912V722L625 540A157 157 0 1 0 545 588Z"/></svg>
+      원큐
+    </a>
+    <div class="menu"><a href="#products">상품</a><a href="#flow">원큐 과정</a><a href="#agent">상담대행</a><a href="#tools">영업 도구</a><a href="#app">앱·웹</a></div>
+    <a class="btn s" href="https://docs.google.com/forms/d/e/1FAIpQLSfkrByFAAexwNrgOnt1pZjZAp09q5Pa2FmEWMz3rGnR8zNuOw/viewform">판매점 가입</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="band" style="padding-block:0">
+    <div class="in hero">
+      <div>
+        <div class="k">판매점을 위한 올인원 영업 플랫폼</div>
+        <h1>정책 확인부터<br>접수, 정산까지<br>원큐 하나로</h1>
+        <p class="sub">인터넷·TV부터 렌탈, CCTV, 랜선공사까지.<br>여러 곳을 오가던 일을 앱 하나에서 끝내고,<br>어려운 상담은 원큐 상담팀에 맡기세요.</p>
+        <div class="acts">
+          <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfkrByFAAexwNrgOnt1pZjZAp09q5Pa2FmEWMz3rGnR8zNuOw/viewform">판매점 가입하기</a>
+          <a class="btn w" href="#app">앱 다운로드</a>
+        </div>
+        <div class="chips"><span>인터넷+TV</span><span>가전렌탈</span><span>기업용 인터넷</span><span>CCTV</span><span>토스플레이스</span><span>랜선공사</span></div>
+      </div>
+
+      <div>
+        <div class="phone">
+          <div class="scr"><img src="app-home-3.jpg" width="780" height="1688" alt="원큐 앱 홈 화면: 판매점 현황(접수내역, 보류, 개통·정산), 고객접수 버튼, 인터넷+TV·가전렌탈·기업용인터넷·CCTV·토스플레이스·랜선공사 카테고리"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" id="products">
+    <div class="in c">
+      <div class="k">취급 상품</div>
+      <h2>고객이 찾는 상품,<br>원큐에 다 있어요</h2>
+      <p class="sub">상품마다 다른 곳에 접수할 필요 없이, 한 번의 상담으로 여러 상품을 함께 제안하세요.</p>
+      <div class="prod" id="prod" style="text-align:left"></div>
+    </div>
+  </section>
+
+  <section class="band" id="flow">
+    <div class="in c">
+      <div class="k">원큐 과정</div>
+      <h2>상담 한 번이면<br>나머지는 원큐가 이어가요</h2>
+      <div class="flow" style="text-align:left">
+        <div><h3>정책 확인</h3><p>통신사·상품별 최신 정책을 앱에서 바로 확인</p></div>
+        <div><h3>고객 접수</h3><p>고객 정보와 상품을 고르고 바로 접수</p></div>
+        <div><h3>진행 확인</h3><p>설치 일정, 보류 사유까지 실시간으로 확인</p></div>
+        <div><h3>개통·정산</h3><p>개통된 건과 정산 내역을 한 화면에서</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray">
+    <div class="in feat">
+      <div class="txt">
+        <div class="k">정책</div>
+        <h2>오늘 바뀐 정책도<br>놓치지 않아요</h2>
+        <p class="sub">통신사 자료와 상품별 정책을 한곳에 모았어요. 고객 앞에서 휴대폰으로 바로 찾아 안내할 수 있어요.</p>
+      </div>
+      <div class="mock" aria-label="정책 목록 예시 화면">
+        <div class="li"><i>유선</i><span><b>인터넷+TV 결합</b><small>통신사별 정책</small></span><span class="pill">오늘 업데이트</span></div>
+        <div class="li"><i>렌탈</i><span><b>정수기·공기청정기</b><small>브랜드별 정책</small></span><span class="pill">오늘 업데이트</span></div>
+        <div class="li"><i>기업</i><span><b>기업용 인터넷</b><small>속도·회선별 정책</small></span><span class="pill n">이번 주</span></div>
+        <div class="li"><i>보안</i><span><b>CCTV</b><small>설치 대수별 정책</small></span><span class="pill n">이번 주</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band white">
+    <div class="in feat r">
+      <div class="txt">
+        <div class="k">접수</div>
+        <h2>고객 접수는<br>몇 번의 터치로</h2>
+        <p class="sub">고객 정보와 상품만 고르면 끝. 접수한 건은 진행 단계별로 정리돼서 따로 기록할 필요가 없어요.</p>
+      </div>
+      <div class="mock" aria-label="고객 접수 예시 화면">
+        <div class="two">
+          <div class="fld"><span>고객명</span><b>김민지</b></div>
+          <div class="fld"><span>연락처</span><b>010-0000-0000</b></div>
+        </div>
+        <div class="fld"><span>상품</span><b>인터넷 500M + TV 기본형</b></div>
+        <div class="fld"><span>설치 희망일</span><b>12월 18일 (금) 오전</b></div>
+        <div class="go">접수하기</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray">
+    <div class="in feat">
+      <div class="txt">
+        <div class="k">진행·정산</div>
+        <h2>개통부터 정산까지<br>한눈에 확인해요</h2>
+        <p class="sub">보류된 건은 사유와 함께 바로 알려드려요. 개통이 끝난 건은 정산 내역까지 이어서 확인할 수 있어요.</p>
+      </div>
+      <div class="mock" aria-label="접수 진행 상태 예시 화면">
+        <div class="li"><i>김</i><span><b>인터넷+TV</b><small>12월 10일 접수</small></span><span class="pill g">정산 완료</span></div>
+        <div class="li"><i>박</i><span><b>정수기 렌탈</b><small>12월 11일 접수</small></span><span class="pill">개통 완료</span></div>
+        <div class="li"><i>이</i><span><b>기업용 인터넷</b><small>12월 11일 접수</small></span><span class="pill n">설치 예정</span></div>
+        <div class="li"><i>최</i><span><b>CCTV 4대</b><small>12월 12일 접수</small></span><span class="pill o">보류 · 서류 확인</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band agent" id="agent">
+    <div class="in">
+      <div class="feat">
+        <div class="txt">
+          <div class="k">상담대행</div>
+          <h2>상담하기 어려운 고객은<br>원큐가 대신 상담해요</h2>
+          <p class="sub">쉬는 날 들어온 문의, 설명이 길고 까다로운 상담, 매장에서 맡기 부담스러운 상담까지. 고객만 연결해 주시면 원큐 상담팀이 이어서 상담해요.</p>
+        </div>
+        <div class="mock" aria-label="상담대행 연결 예시 화면">
+          <div class="call">
+            <div class="av">원큐</div>
+            <div><b>원큐 상담팀이 상담 중이에요</b><small>박○○ 고객님 · 기업용 인터넷 + CCTV</small></div>
+          </div>
+          <div class="li"><i>1</i><span><b>판매점</b><small>고객 정보만 남기고 연결</small></span><span class="pill n">1분</span></div>
+          <div class="li"><i>2</i><span><b>원큐 상담팀</b><small>상품 비교부터 안내까지 상담</small></span><span class="pill">상담 중</span></div>
+          <div class="li"><i>3</i><span><b>접수 완료</b><small>진행 상황은 앱에서 확인</small></span><span class="pill g">완료</span></div>
+        </div>
+      </div>
+      <div class="cases">
+        <div><b>휴무일·영업시간 외</b><p>매장 문을 닫은 날 들어온 문의도 놓치지 않아요.</p></div>
+        <div><b>까다로운 상담</b><p>기업용 회선, CCTV 설치처럼 설명이 많이 필요한 상담을 맡겨요.</p></div>
+        <div><b>맡기 싫은 상담</b><p>시간이 오래 걸리거나 매장에서 하기 부담스러운 상담은 넘기세요.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="tools">
+    <div class="in c">
+      <div class="k">영업 도구</div>
+      <h2>더 많이 팔 수 있게<br>도구까지 챙겼어요</h2>
+      <div class="tools" style="text-align:left">
+        <div><span class="ic"><svg viewBox="0 0 34 34" fill="none" stroke="#5b65ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="11" r="5"/><path d="M4 28c0-5 4-8 9-8s9 3 9 8"/><path d="M24 8h6M24 14h6M26 20h4"/></svg></span><b>CRM</b><p>고객 이력과 약정 만료를 관리하고 재상담 시점을 챙겨요</p></div>
+        <div><span class="ic"><svg viewBox="0 0 34 34" fill="none" stroke="#5b65ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="18" height="28" rx="4"/><path d="M14 27h6"/><path d="M12 10h10M12 15h10M12 20h6"/></svg></span><b>컨설팅 모드</b><p>고객에게 보여주며 상담할 수 있는 전용 화면</p></div>
+        <div><span class="ic"><svg viewBox="0 0 34 34" fill="none" stroke="#5b65ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l2-8h20l2 8"/><path d="M5 13c0 2.5 2 4 4 4s4-1.5 4-4c0 2.5 2 4 4 4s4-1.5 4-4c0 2.5 2 4 4 4s4-1.5 4-4"/><path d="M7 17v13h20V17"/><path d="M14 30v-7h6v7"/></svg></span><b>분양몰</b><p>고객에게 홍보할 수 있는 판매점 전용 사이트를 분양해 드려요</p></div>
+        <div><span class="ic"><svg viewBox="0 0 34 34" fill="none" stroke="#5b65ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M7 11h20l-2 19H9z"/><path d="M12 11V9a5 5 0 0 1 10 0v2"/><circle cx="17" cy="21" r="4.5"/><path d="M15.5 23v-4h2a1.3 1.3 0 0 1 0 2.6h-2"/></svg></span><b>포인트몰</b><p>고객과 판매점 모두에게 포인트가 쌓이고, 그 포인트로 쇼핑할 수 있어요</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band gray" id="app">
+    <div class="in c">
+      <div class="k">앱·웹</div>
+      <h2>매장에서는 PC로,<br>외근 중에는 휴대폰으로</h2>
+      <p class="sub">같은 계정으로 웹과 앱 어디서든 이어서 일할 수 있어요.</p>
+      <div class="dev" style="text-align:left">
+        <a href="https://play.google.com/store/apps/details?id=com.oneq.mobile">
+          <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="13" y="3" width="26" height="46" rx="7" fill="#191f28"/><rect x="16" y="8" width="20" height="36" rx="3" fill="#5b65ff"/><rect x="21" y="5" width="10" height="2" rx="1" fill="#4e5968"/></svg>
+          <h3>안드로이드 앱</h3>
+          <p>Google Play에서 원큐 앱을 바로 설치하세요.</p>
+          <em>Google Play에서 받기 →</em>
+        </a>
+        <a href="https://one-q.co.kr/">
+          <svg viewBox="0 0 52 52" aria-hidden="true"><rect x="3" y="8" width="46" height="30" rx="5" fill="#191f28"/><rect x="7" y="12" width="38" height="22" rx="2" fill="#5b65ff"/><path d="M18 44h16" stroke="#191f28" stroke-width="4" stroke-linecap="round"/><path d="M26 38v6" stroke="#191f28" stroke-width="4"/></svg>
+          <h3>PC 웹</h3>
+          <p>one-q.co.kr에서 바로 로그인해 사용하세요.</p>
+          <em>웹으로 시작하기 →</em>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band cta">
+    <div class="in">
+      <div class="cta-logo"><svg width="24" height="31" viewBox="200 130 625 800" aria-label="원큐 로고" role="img"><path fill="#5b65ff" d="M420 708A292 292 0 1 1 740 620L435 912V722L625 540A157 157 0 1 0 545 588Z"/></svg></div>
+      <h2>이제 원큐 하나로<br>한 번에 끝내세요</h2>
+      <p class="sub">가입 문의나 상담대행 요청은 아래 번호로 연락 주세요.</p>
+      <div class="tel">
+        <a href="tel:1833-3317"><span>대표번호</span><strong>1833-3317</strong></a>
+        <a href="tel:010-4884-1210"><span>휴대폰</span><strong>010-4884-1210</strong></a>
+      </div>
+      <div class="acts">
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSfkrByFAAexwNrgOnt1pZjZAp09q5Pa2FmEWMz3rGnR8zNuOw/viewform">판매점 가입하기</a>
+        <a class="btn o" href="https://play.google.com/store/apps/details?id=com.oneq.mobile"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="#fff" d="M4 2.6v18.8c0 .5.5.8.9.6L21 12.8c.5-.3.5-1 0-1.3L4.9 2c-.4-.2-.9.1-.9.6Z"/></svg>앱 다운로드</a>
+        <a class="btn o" href="https://one-q.co.kr/">웹에서 로그인</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="in">
+    <p><b style="color:var(--ink)"><svg width="14" height="18" viewBox="200 130 625 800" aria-hidden="true" style="vertical-align:-3px;margin-right:6px"><path fill="#5b65ff" d="M420 708A292 292 0 1 1 740 620L435 912V722L625 540A157 157 0 1 0 545 588Z"/></svg>원큐 One-Q</b> · 판매점 올인원 영업 플랫폼</p>
+    <p>대표번호 <a href="tel:1833-3317">1833-3317</a> · 휴대폰 <a href="tel:010-4884-1210">010-4884-1210</a> · <a href="https://one-q.co.kr/">one-q.co.kr</a></p>
+  </div>
+</footer>
+
+<script>
+{
+  const P = 'fill="none" stroke="#5b65ff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"';
+  const ic = {
+    tv: `<svg viewBox="0 0 34 34"><rect x="4" y="7" width="26" height="17" rx="3" ${P}/><path d="M12 29h10M17 24v5" ${P}/><path d="M13 3l4 4 4-4" ${P}/></svg>`,
+    rent: `<svg viewBox="0 0 34 34"><rect x="9" y="3" width="16" height="28" rx="3" ${P}/><path d="M9 13h16" ${P}/><circle cx="17" cy="21" r="3" ${P}/></svg>`,
+    biz: `<svg viewBox="0 0 34 34"><path d="M5 30V9l10-5v26M15 30V13l14 4v13M3 30h28" ${P}/><path d="M9 13v1M9 19v1M20 21h4M20 25h4" ${P}/></svg>`,
+    cctv: `<svg viewBox="0 0 34 34"><path d="M4 11l18-6 3 9-18 6z" ${P}/><path d="M25 12l5-1v6l-6 1M10 19l2 6H5M5 22v6" ${P}/></svg>`,
+    pos: `<svg viewBox="0 0 34 34"><rect x="7" y="4" width="20" height="16" rx="2" ${P}/><path d="M17 20v5M9 30h16l-2-5H11z" ${P}/><path d="M12 10h10M12 14h6" ${P}/></svg>`,
+    lan: `<svg viewBox="0 0 34 34"><rect x="11" y="3" width="12" height="11" rx="2" ${P}/><path d="M14 7v3M17 7v3M20 7v3M17 14v6c0 5 -9 3 -9 9M17 20c0 5 9 3 9 9" ${P}/></svg>`
+  };
+  const items = [
+    ['tv','인터넷+TV','가정용 인터넷과 IPTV 결합 상품을 통신사별로 비교해 접수'],
+    ['rent','가전렌탈','정수기, 공기청정기 등 생활가전 렌탈 상품'],
+    ['biz','기업용 인터넷','사무실·매장용 인터넷 회선과 부가 서비스'],
+    ['cctv','CCTV','매장·사무실 보안 카메라 설치 상품'],
+    ['pos','토스플레이스','매장용 결제 단말기와 포스 도입'],
+    ['lan','랜선공사','사무실·매장 네트워크 배선 공사']
+  ];
+  document.getElementById('prod').innerHTML = items.map(([k,t,d]) => `<article><div class="ic">${ic[k]}</div><h3>${t}</h3><p>${d}</p></article>`).join('');
+}
+</script>
+</body>
+</html>
