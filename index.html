@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://yminellie-boop.github.io/oneq-dealer/og.jpg">
 <link rel="artifact-thumbnail" href="og.jpg">
-<meta name="claude:search" content="통신·렌탈 판매점을 위한 영업 플랫폼 원큐를 소개하는 홍보용 홈페이지입니다. 정책 확인, 고객 접수, 개통·정산을 한곳에서 처리하는 흐름, 휴무일이나 까다로운 고객 상담을 대신 맡아주는 상담대행, 그리고 인터넷·TV, 가전렌탈, 기업용 인터넷, CCTV, 토스플레이스, 랜선공사 상품을 보여줍니다. 흰 바탕에 큰 굵은 제목과 휴대폰 화면 목업을 쓴 핀테크 앱 소개 페이지 스타일입니다.">
+<meta name="claude:search" content="통신·렌탈 판매점을 위한 영업 플랫폼 원큐를 소개하는 홍보용 홈페이지입니다. 정책 확인, 고객 접수, 개통·정산을 한곳에서 처리하는 흐름, 타 상부보다 좋은 정책, 고객 생애주기를 관리하는 CRM, 까다로운 고객 상담을 대신 맡아주는 상담대행, 그리고 인터넷·TV, 가전렌탈, 기업용 인터넷, CCTV, 토스플레이스, 랜선공사 상품을 보여줍니다. 흰 바탕에 큰 굵은 제목과 휴대폰 화면 목업을 쓴 핀테크 앱 소개 페이지 스타일입니다.">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard.min.css">
 <style>
 :root{color-scheme:light;
@@ -129,6 +129,40 @@ nav{max-width:1140px;margin:0 auto;height:64px;display:flex;align-items:center;g
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
 .mock .go{font-size:16px;padding:15px;border-radius:16px}
 
+/* policy & crm */
+.pts{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:10px}
+.pts li{display:flex;align-items:center;gap:10px;font-weight:600;font-size:17px}
+.pts li::before{content:"";flex:none;width:22px;height:22px;border-radius:50%;background:var(--b) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 22 22'%3E%3Cpath d='M6.5 11.5l3 3 6-6.5' fill='none' stroke='%23fff' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100% no-repeat}
+.cmp{background:var(--card);border-radius:22px;padding:22px 20px 16px}
+.gray .cmp{background:var(--gray)}
+.cmp-h{margin-bottom:18px}
+.cmp-h b{display:block;font-size:18px}
+.cmp-h small{color:var(--mute);font-size:14px}
+.bar{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;align-items:center;margin-bottom:12px}
+.bar span{font-size:14px;color:var(--sub);font-weight:600;white-space:nowrap}
+.tr{height:34px;border-radius:10px;background:light-dark(#e9ecf1,#2a2c33);overflow:hidden}
+.tr i{display:flex;align-items:center;justify-content:flex-end;height:100%;border-radius:10px;background:light-dark(#c3c9d3,#4a4f5a)}
+.best span{color:var(--bd);font-size:16px;font-weight:800}
+.best .tr{height:44px}
+.best .tr i{background:linear-gradient(90deg,#7b83ff,#5b65ff);padding-right:12px}
+.best em{font-style:normal;color:#fff;font-weight:700;font-size:14px;white-space:nowrap}
+.ex{font-size:13px;color:var(--mute);margin-top:6px}
+.cust{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--b);color:#fff;border-radius:20px;padding:16px 18px}
+.cust .av{width:48px;height:48px;border-radius:50%;background:#fff;color:var(--b);display:grid;place-items:center;font-weight:800;font-size:18px}
+.cust b{display:block;font-size:17px}
+.cust small{opacity:.85;font-size:14px}
+.cust .pill{background:rgba(255,255,255,.2);color:#fff}
+.life{list-style:none;margin:6px 0 0;padding:0 0 0 8px}
+.life li{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0 12px 22px;border-left:2px solid var(--line)}
+.life li::before{content:"";position:absolute;left:-7px;top:50%;margin-top:-6px;width:12px;height:12px;border-radius:50%;background:var(--b)}
+.life time{font-size:13px;color:var(--mute);font-weight:600;grid-row:span 2}
+.life b{font-size:16px}
+.life small{font-size:13px;color:var(--sub);grid-column:2}
+.life .pill{grid-row:1/3;grid-column:3}
+.life .next{background:var(--bs);border-radius:16px;border-left-color:transparent;margin-left:-8px;padding-left:30px}
+.life .next::before{left:1px;background:#f5a524;box-shadow:0 0 0 4px rgba(245,165,36,.25)}
+@media(max-width:420px){.life li{grid-template-columns:minmax(0,1fr) auto}.life time{grid-row:auto;grid-column:1/-1}.life small{grid-column:1}.life .pill{grid-row:2/4;grid-column:2}.bar{grid-template-columns:72px minmax(0,1fr);gap:8px}.bar span{font-size:13px}.best span{font-size:15px}.best em{font-size:12px}}
+
 /* agent */
 .agent{background:var(--bs)}
 .agent .mock{background:var(--card)}
@@ -232,7 +266,7 @@ footer a{color:var(--sub)}
       <svg width="24" height="31" viewBox="200 130 625 800" aria-hidden="true"><path fill="#5b65ff" d="M420 708A292 292 0 1 1 740 620L435 912V722L625 540A157 157 0 1 0 545 588Z"/></svg>
       원큐
     </a>
-    <div class="menu"><a href="#products">상품</a><a href="#flow">원큐 과정</a><a href="#agent">상담대행</a><a href="#tools">영업 도구</a><a href="#app">앱·웹</a></div>
+    <div class="menu"><a href="#products">상품</a><a href="#policy">정책</a><a href="#flow">원큐 과정</a><a href="#agent">상담대행</a><a href="#tools">영업 도구</a><a href="#app">앱·웹</a></div>
     <a class="btn s" href="https://docs.google.com/forms/d/e/1FAIpQLSfkrByFAAexwNrgOnt1pZjZAp09q5Pa2FmEWMz3rGnR8zNuOw/viewform">판매점 가입</a>
   </nav>
 </header>
@@ -281,18 +315,28 @@ footer a{color:var(--sub)}
     </div>
   </section>
 
-  <section class="band gray">
+  <section class="band gray" id="policy">
     <div class="in feat">
       <div class="txt">
         <div class="k">정책</div>
-        <h2>오늘 바뀐 정책도<br>놓치지 않아요</h2>
-        <p class="sub">통신사 자료와 상품별 정책을 한곳에 모았어요. 고객 앞에서 휴대폰으로 바로 찾아 안내할 수 있어요.</p>
+        <h2>같은 상품도<br>원큐로 접수하면<br>더 남아요</h2>
+        <p class="sub">원큐는 타 상부보다 좋은 정책을 드려요. 매일 바뀌는 통신사·렌탈 정책을 비교해서 판매점에 가장 유리한 조건으로 안내해요.</p>
+        <ul class="pts">
+          <li>타 상부보다 높은 정책</li>
+          <li>매일 업데이트되는 최신 정책</li>
+          <li>정산까지 앱에서 투명하게 확인</li>
+        </ul>
       </div>
-      <div class="mock" aria-label="정책 목록 예시 화면">
+      <div class="mock" aria-label="같은 상품 1건 접수 시 판매점 수익 비교 그림: 원큐가 일반 상부보다 높음">
+        <div class="cmp">
+          <div class="cmp-h"><b>인터넷+TV 1건 접수 시</b><small>판매점 수익 비교</small></div>
+          <div class="bar"><span>일반 상부 A</span><div class="tr"><i style="width:54%"></i></div></div>
+          <div class="bar"><span>일반 상부 B</span><div class="tr"><i style="width:63%"></i></div></div>
+          <div class="bar best"><span>원큐</span><div class="tr"><i style="width:100%"><em>가장 높아요</em></i></div></div>
+          <p class="ex">그래프는 이해를 돕기 위한 예시예요</p>
+        </div>
         <div class="li"><i>유선</i><span><b>인터넷+TV 결합</b><small>통신사별 정책</small></span><span class="pill">오늘 업데이트</span></div>
         <div class="li"><i>렌탈</i><span><b>정수기·공기청정기</b><small>브랜드별 정책</small></span><span class="pill">오늘 업데이트</span></div>
-        <div class="li"><i>기업</i><span><b>기업용 인터넷</b><small>속도·회선별 정책</small></span><span class="pill n">이번 주</span></div>
-        <div class="li"><i>보안</i><span><b>CCTV</b><small>설치 대수별 정책</small></span><span class="pill n">이번 주</span></div>
       </div>
     </div>
   </section>
@@ -328,6 +372,35 @@ footer a{color:var(--sub)}
         <div class="li"><i>박</i><span><b>정수기 렌탈</b><small>12월 11일 접수</small></span><span class="pill">개통 완료</span></div>
         <div class="li"><i>이</i><span><b>기업용 인터넷</b><small>12월 11일 접수</small></span><span class="pill n">설치 예정</span></div>
         <div class="li"><i>최</i><span><b>CCTV 4대</b><small>12월 12일 접수</small></span><span class="pill o">보류 · 서류 확인</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="crm">
+    <div class="in feat r">
+      <div class="txt">
+        <div class="k">CRM 고객 관리</div>
+        <h2>한 번 팔고 끝나는 고객이<br>아니라, 평생 함께하는<br>고객으로</h2>
+        <p class="sub">고객 DB를 원큐에 쌓아 두면 약정 만료, 이사, 추가 상품이 필요한 순간을 놓치지 않아요. 한 고객과 오래 함께할수록 매출이 계속 이어져요.</p>
+        <ul class="pts">
+          <li>고객 DB를 한곳에 안전하게 저장</li>
+          <li>약정 만료·재상담 시점 알림</li>
+          <li>생애주기에 맞춘 추가 상품 제안</li>
+        </ul>
+      </div>
+      <div class="mock" aria-label="한 고객의 생애주기 예시: 인터넷+TV 개통, 정수기 렌탈 추가, 이사 이전, 약정 만료 재상담 알림">
+        <div class="cust">
+          <span class="av">김</span>
+          <span><b>김○○ 고객님</b><small>성남시 · 2024년부터 거래</small></span>
+          <span class="pill g">함께한 지 3년</span>
+        </div>
+        <ol class="life">
+          <li><time>2024.03</time><b>인터넷+TV 개통</b><small>첫 거래</small></li>
+          <li><time>2025.01</time><b>정수기 렌탈 추가</b><small>추가 상품 제안</small></li>
+          <li><time>2026.02</time><b>이사 · 인터넷 이전</b><small>이사 상담</small></li>
+          <li class="next"><time>2027.03</time><b>약정 만료 · 재약정 상담</b><small>미리 알려드려요</small><span class="pill o">D-30 알림</span></li>
+        </ol>
+        <p class="ex">예시 고객이에요</p>
       </div>
     </div>
   </section>
